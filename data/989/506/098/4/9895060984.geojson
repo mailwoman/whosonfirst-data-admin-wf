@@ -9,6 +9,18 @@
     "geom:bbox":"-178.17684,-14.24312,-178.17684,-14.24312",
     "geom:latitude":-14.24312,
     "geom:longitude":-178.17684,
+    "gn:admin1_code":"98612",
+    "gn:asciiname":"Sisifo",
+    "gn:country_code":"WF",
+    "gn:dem":30,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11881063,
+    "gn:latitude":-14.24312,
+    "gn:longitude":-178.17684,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Sisifo",
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680897 (Sigave), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11881063: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11881063"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895060984,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795933254,
     "wof:name":"Sisifo",
     "wof:parent_id":85680897,
     "wof:placetype":"locality",

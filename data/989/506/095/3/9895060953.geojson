@@ -9,6 +9,19 @@
     "geom:bbox":"-178.15689,-14.30138,-178.15689,-14.30138",
     "geom:latitude":-14.30138,
     "geom:longitude":-178.15689,
+    "gn:admin1_code":"98612",
+    "gn:admin2_code":"2",
+    "gn:asciiname":"Luanuku",
+    "gn:country_code":"WF",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880084,
+    "gn:latitude":-14.30138,
+    "gn:longitude":-178.15689,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"Luanuku",
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85680897 (Sigave), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880084: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880084"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895060953,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795933254,
     "wof:name":"Luanuku",
     "wof:parent_id":85680897,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-178.08439,-14.31034,-178.08439,-14.31034",
     "geom:latitude":-14.31034,
     "geom:longitude":-178.08439,
+    "gn:admin1_code":"98611",
+    "gn:admin2_code":"1",
+    "gn:asciiname":"Vaotea",
+    "gn:country_code":"WF",
+    "gn:dem":33,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880864,
+    "gn:latitude":-14.31034,
+    "gn:longitude":-178.08439,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"Vaotea",
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85680905 (Alo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880864: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880864"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895060968,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795933254,
     "wof:name":"Vaotea",
     "wof:parent_id":85680905,
     "wof:placetype":"locality",
