@@ -9,6 +9,18 @@
     "geom:bbox":"-178.13512,-14.30537,-178.13512,-14.30537",
     "geom:latitude":-14.30537,
     "geom:longitude":-178.13512,
+    "gn:admin1_code":"98611",
+    "gn:asciiname":"Fugatoga",
+    "gn:country_code":"WF",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11881041,
+    "gn:latitude":-14.30537,
+    "gn:longitude":-178.13512,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Fugatoga",
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680897 (Sigave), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11881041: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11881041"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895060982,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795933254,
     "wof:name":"Fugatoga",
     "wof:parent_id":85680897,
     "wof:placetype":"locality",

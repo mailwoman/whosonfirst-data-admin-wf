@@ -9,7 +9,19 @@
     "geom:bbox":"-178.17048,-14.27772,-178.17048,-14.27772",
     "geom:latitude":-14.27772,
     "geom:longitude":-178.17048,
+    "gn:admin1_code":"98612",
+    "gn:asciiname":"Vaisei",
+    "gn:country_code":"WF",
+    "gn:dem":9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880079,
+    "gn:latitude":-14.27772,
+    "gn:longitude":-178.17048,
+    "gn:modification_date":"2025-07-14",
+    "gn:name":"Vaisei",
     "gn:population":160,
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85680897 (Sigave), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880079: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880079"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +74,7 @@
         }
     ],
     "wof:id":9895060952,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795933254,
     "wof:name":"Vaisei",
     "wof:parent_id":85680897,
     "wof:placetype":"locality",

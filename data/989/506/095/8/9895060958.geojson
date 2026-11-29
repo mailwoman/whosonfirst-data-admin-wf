@@ -9,6 +9,19 @@
     "geom:bbox":"-178.12006,-14.27124,-178.12006,-14.27124",
     "geom:latitude":-14.27124,
     "geom:longitude":-178.12006,
+    "gn:admin1_code":"98611",
+    "gn:admin2_code":"1",
+    "gn:asciiname":"Fikavi",
+    "gn:country_code":"WF",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880094,
+    "gn:latitude":-14.27124,
+    "gn:longitude":-178.12006,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"Fikavi",
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85680905 (Alo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880094: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880094"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895060958,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795933254,
     "wof:name":"Fikavi",
     "wof:parent_id":85680905,
     "wof:placetype":"locality",

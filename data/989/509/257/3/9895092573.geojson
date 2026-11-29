@@ -9,6 +9,19 @@
     "geom:bbox":"-178.06897,-14.33546,-178.06897,-14.33546",
     "geom:latitude":-14.33546,
     "geom:longitude":-178.06897,
+    "gn:admin1_code":"98611",
+    "gn:admin2_code":"1",
+    "gn:asciiname":"Keu",
+    "gn:country_code":"WF",
+    "gn:dem":16,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11881005,
+    "gn:latitude":-14.33546,
+    "gn:longitude":-178.06897,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"Keu",
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85680905 (Alo), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11881005: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11881005"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895092573,
-    "wof:lastmodified":1795746197,
+    "wof:lastmodified":1795933254,
     "wof:name":"Keu",
     "wof:parent_id":85680905,
     "wof:placetype":"locality",

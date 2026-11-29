@@ -9,6 +9,18 @@
     "geom:bbox":"-178.11151,-14.27848,-178.11151,-14.27848",
     "geom:latitude":-14.27848,
     "geom:longitude":-178.11151,
+    "gn:admin1_code":"98611",
+    "gn:asciiname":"Olu",
+    "gn:country_code":"WF",
+    "gn:dem":11,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880093,
+    "gn:latitude":-14.27848,
+    "gn:longitude":-178.11151,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Olu",
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680905 (Alo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880093: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880093"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895060957,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795933254,
     "wof:name":"Olu",
     "wof:parent_id":85680905,
     "wof:placetype":"locality",

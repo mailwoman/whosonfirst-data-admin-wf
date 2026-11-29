@@ -9,6 +9,19 @@
     "geom:bbox":"-178.08997,-14.30784,-178.08997,-14.30784",
     "geom:latitude":-14.30784,
     "geom:longitude":-178.08997,
+    "gn:admin1_code":"98611",
+    "gn:admin2_code":"1",
+    "gn:asciiname":"Aletafa",
+    "gn:country_code":"WF",
+    "gn:dem":115,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880862,
+    "gn:latitude":-14.30784,
+    "gn:longitude":-178.08997,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"Aletafa",
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85680905 (Alo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880862: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880862"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895060966,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795933254,
     "wof:name":"Aletafa",
     "wof:parent_id":85680905,
     "wof:placetype":"locality",

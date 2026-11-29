@@ -9,7 +9,19 @@
     "geom:bbox":"-178.1515,-14.25467,-178.1515,-14.25467",
     "geom:latitude":-14.25467,
     "geom:longitude":-178.1515,
+    "gn:admin1_code":"98611",
+    "gn:asciiname":"Tuatafa",
+    "gn:country_code":"WF",
+    "gn:dem":17,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11880901,
+    "gn:latitude":-14.25467,
+    "gn:longitude":-178.1515,
+    "gn:modification_date":"2025-07-14",
+    "gn:name":"Tuatafa",
     "gn:population":2,
+    "gn:timezone":"Pacific/Wallis",
     "iso:country":"WF",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85680897 (Sigave), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11880901: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11880901"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +74,7 @@
         }
     ],
     "wof:id":9895060972,
-    "wof:lastmodified":1795735132,
+    "wof:lastmodified":1795933254,
     "wof:name":"Tuatafa",
     "wof:parent_id":85680897,
     "wof:placetype":"locality",
